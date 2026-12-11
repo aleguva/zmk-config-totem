@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="733.16" height="267.46"
+     viewBox="0 0 733.16 267.46">
+
+  <defs>
+    <style>
+      .cls-key {
+        fill: #1f2630;
+        stroke: #58a6ff;
+        stroke-width: 0.6px;
+      }
+      text {
+        font-family: monospace;
+        text-anchor: middle;
+        dominant-baseline: middle;
+        fill: #58a6ff;
+        font-size: 14px;
+        font-weight: bold;
+      }
+    </style>
+  </defs>
+
+  <rect width="733.16" height="267.46" fill="#0d1117"/>
+
+  <g id="keys">
+    <rect id="k00" class="cls-key" x="42.36" y="74.32" width="49.61" height="46.77" rx="2.61" transform="rotate(-10 67.2 97.7)"/>
+    <text x="67.16499999999999" y="97.705" transform="rotate(-10 67.2 97.7)">k00</text>
+    <rect id="k01" class="cls-key" x="99.69" y="30.30" width="49.61" height="46.77" rx="2.61" transform="rotate(-4 124.5 53.7)"/>
+    <text x="124.495" y="53.685" transform="rotate(-4 124.5 53.7)">k01</text>
+    <rect id="k02" class="cls-key" x="157.96" y="1.41" width="49.61" height="46.77" rx="2.61"/>
+    <text x="182.76500000000001" y="24.795">k02</text>
+    <rect id="k03" class="cls-key" x="208.96" y="25.42" width="49.61" height="46.77" rx="2.61"/>
+    <text x="233.76500000000001" y="48.80500000000001">k03</text>
+    <rect id="k04" class="cls-key" x="259.97" y="33.02" width="49.61" height="46.77" rx="2.61"/>
+    <text x="284.77500000000003" y="56.405">k04</text>
+    <rect id="k05" class="cls-key" x="423.36" y="33.02" width="49.61" height="46.77" rx="2.61"/>
+    <text x="448.165" y="56.405">k05</text>
+    <rect id="k06" class="cls-key" x="474.36" y="25.42" width="49.61" height="46.77" rx="2.61"/>
+    <text x="499.165" y="48.80500000000001">k06</text>
+    <rect id="k07" class="cls-key" x="525.36" y="1.41" width="49.61" height="46.77" rx="2.61"/>
+    <text x="550.165" y="24.795">k07</text>
+    <rect id="k08" class="cls-key" x="585.05" y="28.89" width="46.77" height="49.61" rx="2.61" transform="rotate(-86 608.4 53.7)"/>
+    <text x="608.435" y="53.695" transform="rotate(-86 608.4 53.7)">k08</text>
+    <rect id="k09" class="cls-key" x="642.38" y="72.90" width="46.77" height="49.61" rx="2.61" transform="rotate(-80 665.8 97.7)"/>
+    <text x="665.765" y="97.70500000000001" transform="rotate(-80 665.8 97.7)">k09</text>
+    <rect id="k10" class="cls-key" x="50.66" y="121.83" width="49.61" height="46.77" rx="2.61" transform="rotate(-10 75.5 145.2)"/>
+    <text x="75.465" y="145.215" transform="rotate(-10 75.5 145.2)">k10</text>
+    <rect id="k11" class="cls-key" x="103.09" y="78.41" width="49.61" height="46.77" rx="2.61" transform="rotate(-4 127.9 101.8)"/>
+    <text x="127.89500000000001" y="101.795" transform="rotate(-4 127.9 101.8)">k11</text>
+    <rect id="k12" class="cls-key" x="157.96" y="49.51" width="49.61" height="46.77" rx="2.61"/>
+    <text x="182.76500000000001" y="72.895">k12</text>
+    <rect id="k13" class="cls-key" x="208.96" y="73.62" width="49.61" height="46.77" rx="2.61"/>
+    <text x="233.76500000000001" y="97.00500000000001">k13</text>
+    <rect id="k14" class="cls-key" x="259.97" y="81.22" width="49.61" height="46.77" rx="2.61"/>
+    <text x="284.77500000000003" y="104.605">k14</text>
+    <rect id="k15" class="cls-key" x="423.36" y="81.22" width="49.61" height="46.77" rx="2.61"/>
+    <text x="448.165" y="104.605">k15</text>
+    <rect id="k16" class="cls-key" x="474.36" y="73.62" width="49.61" height="46.77" rx="2.61"/>
+    <text x="499.165" y="97.00500000000001">k16</text>
+    <rect id="k17" class="cls-key" x="525.36" y="49.51" width="49.61" height="46.77" rx="2.61"/>
+    <text x="550.165" y="72.895">k17</text>
+    <rect id="k18" class="cls-key" x="581.65" y="76.99" width="46.77" height="49.61" rx="2.61" transform="rotate(-86 605 101.8)"/>
+    <text x="605.035" y="101.79499999999999" transform="rotate(-86 605 101.8)">k18</text>
+    <rect id="k19" class="cls-key" x="634.08" y="120.41" width="46.77" height="49.61" rx="2.61" transform="rotate(-80 657.5 145.2)"/>
+    <text x="657.465" y="145.215" transform="rotate(-80 657.5 145.2)">k19</text>
+    <rect id="k20" class="cls-key" x="59.06" y="169.23" width="49.61" height="46.77" rx="2.61" transform="rotate(-10 83.9 192.6)"/>
+    <text x="83.86500000000001" y="192.61499999999998" transform="rotate(-10 83.9 192.6)">k20</text>
+    <rect id="k21" class="cls-key" x="106.39" y="126.41" width="49.61" height="46.77" rx="2.61" transform="rotate(-4 131.2 149.8)"/>
+    <text x="131.195" y="149.795" transform="rotate(-4 131.2 149.8)">k21</text>
+    <rect id="k22" class="cls-key" x="157.96" y="97.71" width="49.61" height="46.77" rx="2.61"/>
+    <text x="182.76500000000001" y="121.095">k22</text>
+    <rect id="k23" class="cls-key" x="208.96" y="121.82" width="49.61" height="46.77" rx="2.61"/>
+    <text x="233.76500000000001" y="145.20499999999998">k23</text>
+    <rect id="k24" class="cls-key" x="259.97" y="129.33" width="49.61" height="46.77" rx="2.61"/>
+    <text x="284.77500000000003" y="152.715">k24</text>
+    <rect id="k25" class="cls-key" x="423.36" y="129.33" width="49.61" height="46.77" rx="2.61"/>
+    <text x="448.165" y="152.715">k25</text>
+    <rect id="k26" class="cls-key" x="474.36" y="121.82" width="49.61" height="46.77" rx="2.61"/>
+    <text x="499.165" y="145.20499999999998">k26</text>
+    <rect id="k27" class="cls-key" x="525.36" y="97.71" width="49.61" height="46.77" rx="2.61"/>
+    <text x="550.165" y="121.095">k27</text>
+    <rect id="k28" class="cls-key" x="578.35" y="124.99" width="46.77" height="49.61" rx="2.61" transform="rotate(-86 601.7 149.8)"/>
+    <text x="601.735" y="149.795" transform="rotate(-86 601.7 149.8)">k28</text>
+    <rect id="k29" class="cls-key" x="625.68" y="167.81" width="46.77" height="49.61" rx="2.61" transform="rotate(-80 649.1 192.6)"/>
+    <text x="649.0649999999999" y="192.615" transform="rotate(-80 649.1 192.6)">k29</text>
+    <rect id="k30" class="cls-key" x="194.74" y="180.27" width="49.61" height="46.77" rx="2.61"/>
+    <text x="219.54500000000002" y="203.655">k30</text>
+    <rect id="k31" class="cls-key" x="252.67" y="186.64" width="46.77" height="49.61" rx="2.61" transform="rotate(-75 276 211.4)"/>
+    <text x="276.055" y="211.445" transform="rotate(-75 276 211.4)">k31</text>
+    <rect id="k32" class="cls-key" x="304.89" y="208.37" width="46.77" height="49.61" rx="2.61" transform="rotate(-60 328.3 233.2)"/>
+    <text x="328.275" y="233.175" transform="rotate(-60 328.3 233.2)">k32</text>
+    <rect id="k33" class="cls-key" x="379.85" y="209.78" width="49.61" height="46.77" rx="2.61" transform="rotate(-30 404.6 233.2)"/>
+    <text x="404.65500000000003" y="233.165" transform="rotate(-30 404.6 233.2)">k33</text>
+    <rect id="k34" class="cls-key" x="432.07" y="188.06" width="49.61" height="46.77" rx="2.61" transform="rotate(-15 456.9 211.4)"/>
+    <text x="456.875" y="211.445" transform="rotate(-15 456.9 211.4)">k34</text>
+    <rect id="k35" class="cls-key" x="488.59" y="180.27" width="49.61" height="46.77" rx="2.61"/>
+    <text x="513.395" y="203.655">k35</text>
+    <rect id="k36" class="cls-key" x="4.98" y="156.81" width="49.61" height="46.77" rx="2.61" transform="rotate(-10 29.8 180.2)"/>
+    <text x="29.785" y="180.195" transform="rotate(-10 29.8 180.2)">k36</text>
+    <rect id="k37" class="cls-key" x="679.76" y="155.39" width="46.77" height="49.61" rx="2.61" transform="rotate(-80 703.1 180.2)"/>
+    <text x="703.145" y="180.195" transform="rotate(-80 703.1 180.2)">k37</text>
+  </g>
+</svg>
